@@ -64,6 +64,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "Zi3om3Q1TmdRVV3miNkazSWQKjyS6Z4AMvqjcM-8nTQ",
+  },
   category: "technology",
 };
 
