@@ -5,9 +5,10 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { images, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "À propos",
+  title: "À propos — Agence digitale au Maroc",
   description:
-    "Bell & Co — agence de création d’apps, logiciels et accompagnement informatique.",
+    "Bell & Co est une agence digitale au Maroc spécialisée dans la création d’applications mobiles, les logiciels sur mesure et l’accompagnement informatique.",
+  alternates: { canonical: "/a-propos" },
 };
 
 const values = [

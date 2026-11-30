@@ -5,9 +5,16 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Services — Applications mobiles, logiciels & IT",
   description:
-    "Création d’applications, logiciels sur mesure et accompagnement informatique par Bell & Co.",
+    "Services Bell & Co : création d’applications mobiles, développement de logiciels sur mesure et accompagnement informatique au Maroc.",
+  alternates: { canonical: "/services" },
+  keywords: [
+    "création application mobile",
+    "développement logiciel Maroc",
+    "accompagnement informatique",
+    "agence digitale",
+  ],
 };
 
 export default function ServicesPage() {
@@ -16,8 +23,8 @@ export default function ServicesPage() {
       <div className="mx-auto w-full max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <SectionHeading
           eyebrow="Services"
-          title="Apps, logiciels & accompagnement"
-          description="Bell & Co intervient de la conception à la mise en production, avec un suivi clair et un livrable utilisable."
+          title="Applications mobiles, logiciels & accompagnement IT"
+          description="Bell & Co intervient de la conception à la mise en production : apps mobiles, logiciels métiers et suivi informatique."
         />
 
         <div className="mt-14 space-y-8">

@@ -4,8 +4,10 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: "Contactez Bell & Co pour un projet app, logiciel ou accompagnement IT.",
+  title: "Contact — Devis application mobile & logiciel",
+  description:
+    "Contactez Bell & Co pour un devis : création d’application mobile, développement logiciel ou accompagnement informatique au Maroc.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {

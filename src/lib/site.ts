@@ -1,8 +1,22 @@
 export const site = {
   name: "Bell & Co",
-  tagline: "Création d’apps, logiciels & accompagnement informatique",
+  url: "https://bellandco.agency",
+  tagline: "Création d’applications mobiles, logiciels & accompagnement informatique",
   description:
-    "Bell & Co conçoit des applications, des logiciels et accompagne les entreprises dans leur transformation informatique.",
+    "Bell & Co — agence digitale au Maroc. Création d’applications mobiles, développement de logiciels sur mesure et accompagnement informatique pour entreprises.",
+  keywords: [
+    "application mobile",
+    "création application mobile",
+    "développement application mobile Maroc",
+    "développement logiciel",
+    "logiciel sur mesure",
+    "agence digitale Maroc",
+    "agence web Maroc",
+    "accompagnement informatique",
+    "développement app",
+    "création logiciel métier",
+    "Bell & Co",
+  ],
   email: "contact@bellandco.io",
   phoneDisplay: "06 34 47 12 78",
   phoneTel: "+212634471278",
@@ -30,24 +44,24 @@ export const images = {
 export const services = [
   {
     slug: "apps",
-    title: "Création d’applications",
+    title: "Création d’applications mobiles & web",
     summary:
-      "Applications web et mobiles pensées pour vos utilisateurs et vos process métier.",
+      "Applications mobiles et web pensées pour vos utilisateurs et vos process métier — iOS, Android et responsive.",
     image: "/images/bell-apps.jpg",
     points: [
-      "Apps web & mobile",
-      "Interfaces claires et performantes",
+      "Applications mobiles",
+      "Apps web & interfaces",
       "Parcours utilisateur soignés",
     ],
   },
   {
     slug: "logiciels",
-    title: "Logiciels sur mesure",
+    title: "Développement de logiciels sur mesure",
     summary:
-      "Outils internes et plateformes métier adaptés à votre façon de travailler.",
+      "Logiciels métiers et plateformes adaptés à votre façon de travailler, de la conception à la mise en production.",
     image: "/images/bell-software.jpg",
     points: [
-      "Outils métier",
+      "Logiciels métiers",
       "Automatisation",
       "Intégrations systèmes",
     ],
@@ -56,10 +70,10 @@ export const services = [
     slug: "accompagnement",
     title: "Accompagnement informatique",
     summary:
-      "Conseil, mise en place et suivi pour faire avancer vos projets digitaux sereinement.",
+      "Conseil, déploiement et suivi pour faire avancer vos projets digitaux sereinement au Maroc.",
     image: "/images/bell-accompagnement.jpg",
     points: [
-      "Cadrage & conseil",
+      "Cadrage & conseil IT",
       "Déploiement",
       "Support & évolution",
     ],

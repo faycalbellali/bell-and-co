@@ -5,9 +5,10 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { projects } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Réalisations",
+  title: "Réalisations — Logiciels & applications en cours",
   description:
-    "Projets et créations livrés par Bell & Co — apps, logiciels et accompagnement IT.",
+    "Réalisations Bell & Co : logiciels métiers et applications en développement (SI dentaire, Ortho).",
+  alternates: { canonical: "/realisations" },
 };
 
 export default function RealisationsPage() {

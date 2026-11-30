@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { SectionHeading } from "@/components/SectionHeading";
 import { images, projects, services, site } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Création d’applications mobiles & logiciels au Maroc",
+  description: site.description,
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   return (
@@ -10,7 +17,7 @@ export default function HomePage() {
       <section className="relative min-h-[86vh] overflow-hidden">
         <Image
           src={images.hero}
-          alt="Espace de travail digital Bell & Co"
+          alt="Création d’applications mobiles et logiciels — Bell & Co Maroc"
           fill
           priority
           className="object-cover"
@@ -22,11 +29,12 @@ export default function HomePage() {
             {site.name}
           </p>
           <h1 className="animate-rise-delay-1 mt-5 max-w-3xl font-display text-2xl font-semibold leading-tight tracking-tight text-mist md:text-4xl">
-            Logiciels, apps &amp; systèmes qui tiennent la route.
+            Création d’applications mobiles, logiciels &amp; accompagnement
+            informatique au Maroc.
           </h1>
           <p className="animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed text-mist/80 md:text-lg">
-            Nous créons des applications et des logiciels, et accompagnons vos
-            équipes informatiques de bout en bout.
+            Agence digitale : développement d’apps mobiles, logiciels sur mesure
+            et suivi IT pour les entreprises.
           </p>
           <div className="animate-rise-delay-2 mt-8 flex flex-wrap gap-3">
             <Button href="/contact">Démarrer un projet</Button>
@@ -144,14 +152,47 @@ export default function HomePage() {
       </section>
 
       <section className="border-t border-line/50">
+        <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8 md:py-28">
+          <SectionHeading
+            eyebrow="Expertise"
+            title="Pourquoi choisir Bell & Co ?"
+            description="Nous aidons les entreprises au Maroc à digitaliser leurs process avec des solutions concrètes."
+          />
+          <div className="mt-10 max-w-3xl space-y-5 text-base leading-relaxed text-muted md:text-lg">
+            <p>
+              Vous cherchez une{" "}
+              <strong className="font-semibold text-mist">
+                application mobile
+              </strong>
+              , un{" "}
+              <strong className="font-semibold text-mist">
+                logiciel sur mesure
+              </strong>{" "}
+              ou un partenaire pour l’
+              <strong className="font-semibold text-mist">
+                accompagnement informatique
+              </strong>{" "}
+              ? Bell & Co conçoit, développe et déploie des outils adaptés à
+              votre métier.
+            </p>
+            <p>
+              De la création d’applications web et mobiles au développement de
+              systèmes d’information, notre équipe vous accompagne de l’idée
+              jusqu’à la mise en production — avec un suivi clair et un livrable
+              utilisable.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line/50">
         <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8 md:py-24">
           <div className="overflow-hidden rounded-3xl bg-signal px-8 py-12 text-white md:px-12 md:py-14">
             <h2 className="font-display max-w-2xl text-3xl font-bold tracking-tight md:text-4xl">
-              Un projet app, logiciel ou accompagnement IT ?
+              Un projet d’application mobile, logiciel ou IT ?
             </h2>
             <p className="mt-4 max-w-xl text-base text-white/85">
-              Parlons de votre besoin. On affine ensuite textes, contacts et
-              photos définitives.
+              Parlons de votre besoin — devis et cadrage sans engagement.
             </p>
             <div className="mt-8">
               <Link
