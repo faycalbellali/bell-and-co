@@ -18,9 +18,9 @@ export const site = {
     "Bell & Co",
   ],
   email: "contact@bellandco.io",
-  phoneDisplay: "06 34 47 12 78",
-  phoneTel: "+212634471278",
-  whatsapp: "212634471278",
+  phoneDisplay: "+212 707-468720",
+  phoneTel: "+212707468720",
+  whatsapp: "212707468720",
   city: "Maroc",
   social: {
     linkedin: "#",
